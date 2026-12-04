@@ -1,0 +1,43 @@
+SCR_GameModeEditor GameMode_InsurgencyAdvanced1 : "{CC46DF266B89439D}Prefabs/MP/Modes/InsurgencyAdvanced/GameMode_InsurgencyAdvanced.et" {
+ components {
+  INS_AmbientPatrolManager "{69226EB846FFAEFF}" {
+   m_sINFDefenceSlotCache ""
+  }
+  SCR_EditorCameraDefaultsComponent "{6AD3434CBB275EE7}" {
+   m_aPositions {
+    SCR_CameraCoordinates "{6AD3434CA720FCB9}" {
+     m_vCameraPosition 9502.98 638.98 3948.21
+     m_vCameraAngles -8.63 -31.69 0
+    }
+    SCR_CameraCoordinates "{6AD3434C879EE345}" {
+     m_vCameraPosition 5621.08 136.51 9005.8
+     m_vCameraAngles -10.13 -234.19 0
+    }
+   }
+  }
+ }
+ coords 425.095 655.167 449.482
+ {
+  SCR_FactionManager "6A9913029153B99D" {
+   ID "56E685E92F1B7E7A"
+   Factions {
+    SCR_Faction "{56DEAC40D2DBC8B1}" {
+     m_bIsPlayable 1
+    }
+   }
+  }
+ }
+}
+BasePreloadManager BasePreloadManager {
+ coords 425.095 655.167 449.482
+ PrefabsToPreload {
+  PreloadEntry "{693CEBC664BFAC8B}" {
+   Prefab "{45C675ED3CFBBEC5}Prefabs/Props/Military/Compositions/US/ArsenalBox_US.et"
+   FullyPreload 1
+  }
+  PreloadEntry "{693CEBC67E0C9C34}" {
+   Prefab "{F29A05EBA7063E7C}Prefabs/Props/Military/Sandbags/Sandbag_01_wall_solid_plastic.et"
+   FullyPreload 1
+  }
+ }
+}

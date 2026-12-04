@@ -1,0 +1,100 @@
+GenericEntity : "{2FE44206E527DA4C}Prefabs/Props/Military/Compositions/US/VehicleService_US_Medium.et" {
+ components {
+  SCR_CampaignBuildingProviderComponent "{5ED49CDEA85A0083}" {
+   m_fBuildingRadius 50
+   m_aAvailableTraits +{
+    VEHICLE_HELICOPTER
+    VEHICLE_CAR
+   }
+  }
+ }
+ coords 8342.109 322.188 2134.156
+ angles 0 -42.147 0
+}
+GenericEntity : "{3177A9D23738170F}Prefabs/Compositions/Misc/CustomEntities/InteractionPoints/FuelService_US_NoAffiliation.et" {
+ components {
+  SCR_FuelSupportStationComponent "{5EA8A5EFA3C1923E}" {
+   m_fRange 50
+  }
+ }
+ coords 8324.759 322.186 2104.642
+ angles 0 180 0
+}
+$grp GenericEntity : "{45C675ED3CFBBEC5}Prefabs/Props/Military/Compositions/US/ArsenalBox_US.et" {
+ {
+  coords 8339.061 322.188 2133.907
+  angles 0 -32.11 0
+ }
+ {
+  coords 8332.88 322.188 2129.904
+  angles 0 57.173 0
+ }
+}
+StaticModelEntity : "{532795AD51CFBEDF}PrefabsEditable/Auto/Structures/Infrastructure/Piping/E_DieselPipe_01_hose_V2.et" {
+ components {
+  SCR_EditableEntityComponent "{5EF0C52A3F7B1374}" {
+   Enabled 0
+  }
+ }
+ coords 8325.727 322.943 2104.545
+ angles 0 0 53.38
+}
+GenericEntity : "{59D6B1466E9A7A64}Prefabs/Props/Military/Compositions/US/PersonnelService_US.et" {
+ coords 8343.152 322.188 2135.594
+ angles 0 -90.909 0
+}
+GameEntity : "{82A575F7D83C3231}Prefabs/Props/Military/Compositions/US/HeliWeapons_ArsenalBox_HeliPad_US.et" {
+ components {
+  SCR_FuelSupportStationComponent "{6932DAFDC2A45FF3}" {
+   m_fRange 50
+  }
+  SCR_RepairSupportStationComponent "{6932DAFD61C89470}" {
+   m_fRange 50
+  }
+  SCR_VehicleWeaponSupportStationComponent "{61B2A377EAFB909E}" {
+   m_fRange 25
+  }
+  UniversalInventoryStorageComponent "{56F2C6D15FE6C4CE}" {
+   Enabled 0
+  }
+ }
+ coords 8327.923 322.387 2105.005
+ angles 0 -156.537 0
+ {
+  GameEntity {
+   ID "631B64AA897A2786"
+   coords -0.129 0.936 -1.259
+  }
+  GameEntity {
+   ID "631B64AD64E321F5"
+   coords 0.011 1.1 0.617
+  }
+  GenericEntity {
+   ID "632494C9A225A8E3"
+   coords 0.023 1.094 -0.288
+  }
+  GenericEntity {
+   ID "61B2A377DDDEF07E"
+   coords -0.368 0.261 -0.075
+  }
+ }
+}
+GenericEntity : "{92EA309B969AE787}Prefabs/Structures/Signs/Military/Supplies/Sign_SupplyStorage_01_Fuel_US.et" {
+ components {
+  InventoryItemComponent "{5E9697F253F88D41}" {
+   Enabled 0
+  }
+  SCR_ResourceComponent "{5E3298BE225F0743}" {
+   Enabled 0
+  }
+  ActionsManagerComponent "{5E3298BE3694CAAB}" {
+   Enabled 0
+  }
+ }
+ coords 8326.468 322.388 2104.142
+ angles 0 -149.578 0
+}
+GenericEntity : "{9F35A268E0DD98A4}Prefabs/Props/Military/Fuel/MobileWaterTank_US_01_fuel.et" {
+ coords 8330.11 322.387 2108.059
+ angles 0 90 0
+}

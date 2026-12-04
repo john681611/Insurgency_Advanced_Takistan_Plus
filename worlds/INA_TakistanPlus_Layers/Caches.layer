@@ -1,0 +1,380 @@
+$grp GenericEntity : "{D1F622E16EA54223}Prefabs/INS_CacheSpawnPoint.et" {
+ Ahmaday_1 {
+  coords 3633.498 393.801 1339.472
+ }
+ Ahmaday_2 {
+  coords 3592.496 398.208 1391.441
+ }
+ Ahmaday_3 {
+  coords 3681.012 386.678 1168.638
+ }
+ Anar_1 {
+  coords 6245.872 344.866 5736.268
+ }
+ Anar_2 {
+  coords 6214.484 341.869 5576.761
+ }
+ Anar_3 {
+  coords 5803.873 339.184 5610.603
+ }
+ Anar_Industrial_Site_1 {
+  coords 6383.121 354.627 5080.364
+ }
+ Anar_Industrial_Site_2 {
+  coords 6392.417 351.919 5057.209
+ }
+ Anar_Industrial_Site_3 {
+  coords 6225.354 343.508 5262.271
+ }
+ Bastam_1 {
+  coords 5701.312 108.334 8965.826
+ }
+ Bastam_2 {
+  coords 5747.229 113.291 9030.138
+ }
+ Bastam_3 {
+  coords 5608.242 112.136 8947.888
+ }
+ Chak_Chak_1 {
+  coords 4366.187 352.958 567.603
+ }
+ Chak_Chak_2 {
+  coords 4690.276 350.719 679.334
+ }
+ Chak_Chak_3 {
+  coords 4687.556 348.407 757.373
+ }
+ Chaman_1 {
+  coords 579.461 272.463 2850.185
+ }
+ Chaman_2 {
+  coords 542.365 271.176 2876.663
+ }
+ Chaman_3 {
+  coords 344.682 278.855 2853.132
+ }
+ Chardarakth_1 {
+  coords 10374.051 381.762 2385.558
+ }
+ Chardarakth_2 {
+  coords 10258.356 385.835 2538.482
+ }
+ Chardarakth_3 {
+  coords 10325.123 406.96 2606.559
+ }
+ Falar_1 {
+  coords 6049.735 148.838 7369.743
+ }
+ Falar_2 {
+  coords 6110.042 154.332 7430.703
+ }
+ Falar_3 {
+  coords 5970.43 152.134 7449.093
+ }
+ Feruz_Abad_1 {
+  coords 5324.652 172.96 6248.745
+ }
+ Feruz_Abad_2 {
+  coords 5234.262 176.066 6148.124
+ }
+ Feruz_Abad_3 {
+  coords 5151.229 171.844 6094.512
+ }
+ Feruz_Abad_Military_Base_1 {
+  coords 5412.771 221.123 6027.862
+ }
+ Feruz_Abad_Military_Base_2 {
+  coords 5443.461 167.809 6302.164
+ }
+ Feruz_Abad_Military_Base_3 {
+  coords 5189.347 190.165 6282.218
+ }
+ Feruz_Abad_Outpost_1 {
+  coords 5285.42 272.901 5858.885
+ }
+ Feruz_Abad_Outpost_2 {
+  coords 4711.673 185.712 5820.486
+ }
+ Feruz_Abad_Outpost_3 {
+  coords 5914.794 204.825 6449.799
+ }
+ Garmarud_1 {
+  coords 9226.146 231.971 6828.275
+ }
+ Garmarud_2 {
+  coords 9116.403 245.516 6704.903
+ }
+ Garmarud_3 {
+  coords 9307.5 239.737 6726.948
+ }
+ Garmsar_1 {
+  coords 10606.641 290.113 6505.574
+ }
+ Garmsar_2 {
+  coords 10554.068 287.849 6510.98
+ }
+ Garmsar_3 {
+  coords 10458.212 283.209 6449.317
+ }
+ Garmsar_Military_Base_1 {
+  coords 10841.525 317.262 6501.352
+ }
+ Garmsar_Military_Base_2 {
+  coords 10873.646 319.147 6499.596
+ }
+ Garmsar_Military_Base_3 {
+  coords 10935.532 308.661 6341.104
+ }
+ Hazar_Bagh_1 {
+  coords 11232.237 438.665 2461.334
+ }
+ Hazar_Bagh_2 {
+  coords 11170.407 441.447 2560.56
+ }
+ Hazar_Bagh_3 {
+  coords 11046.947 429.364 2507.72
+ }
+ Hazar_Bagh_Industrial_Site_1 {
+  coords 11944.404 399.763 2593.985
+ }
+ Hazar_Bagh_Industrial_Site_2 {
+  coords 11970.811 401.445 2572.813
+ }
+ Hazar_Bagh_Industrial_Site_3 {
+  coords 11952.793 402.786 2555.331
+ }
+ Huzrutimam_1 {
+  coords 6127.178 319.777 1160.823
+ }
+ Huzrutimam_2 {
+  coords 6153.951 327.562 1222.538
+ }
+ Huzrutimam_3 {
+  coords 6046.778 322.261 1143.897
+ }
+ Imarat_1 {
+  coords 8310.739 204.868 7868.845
+ }
+ Imarat_2 {
+  coords 8397.548 201.689 7709.743
+ }
+ Imarat_3 {
+  coords 8387.769 244.282 8032.187
+ }
+ Jaza_1 {
+  coords 8799.968 359.926 1888.453
+ }
+ Jaza_2 {
+  coords 9282.668 359.744 1915.274
+ }
+ Jaza_3 {
+  coords 9415.01 382.91 1804.118
+ }
+ Jilavur_1 {
+  coords 2549.039 226.043 5081.405
+ }
+ Jilavur_2 {
+  coords 2454.764 223.195 5161.373
+ }
+ Jilavur_3 {
+  coords 2632.903 230.676 5065.216
+ }
+ Jilavur_Military_Base_1 {
+  coords 2682.928 223.604 5133.035
+ }
+ Jilavur_Military_Base_2 {
+  coords 2533.813 220.635 5023.681
+ }
+ Jilavur_Military_Base_3 {
+  coords 2627.319 225.68 5130.734
+ }
+ Kakaru_1 {
+  coords 5362.076 268.047 4766.271
+ }
+ Kakaru_2 {
+  coords 5324.511 270.827 4733.385
+ }
+ Kakaru_3 {
+  coords 5346.124 253.222 4908.429
+ }
+ Karachinar_1 {
+  coords 12394.323 172.083 10525.006
+ }
+ Karachinar_2 {
+  coords 12370.585 184.507 10389.569
+ }
+ Karachinar_3 {
+  coords 12324.161 189.779 10289.462
+ }
+ Khushab_1 {
+  coords 1577.9 258.294 5750.275
+ }
+ Khushab_2 {
+  coords 1520.316 276.946 5871.763
+ }
+ Khushab_3 {
+  coords 1730.307 255.407 5653.598
+ }
+ Lalezar_Refinery_1 {
+  coords 4662.333 159.345 9521.172
+ }
+ Lalezar_Refinery_2 {
+  coords 4711.006 163.641 9536.461
+ }
+ Lalezar_Refinery_3 {
+  coords 4757.52 160.177 9567.319
+ }
+ Landay_1 {
+  coords 1934.395 406.107 382.609
+ }
+ Landay_2 {
+  coords 1869.495 411.318 373.112
+ }
+ Landay_3 {
+  coords 2093.322 389.968 370.238
+ }
+ Loy_Manara_1 {
+  coords 8626.37 336.776 2506.897
+ }
+ Loy_Manara_2 {
+  coords 8591.984 342.278 2534.21
+ }
+ Loy_Manara_3 {
+  coords 8564.146 328.707 2431.954
+ }
+ Loy_Manara_Refinery_1 {
+  coords 7168.551 307.797 997.591
+ }
+ Loy_Manara_Refinery_2 {
+  coords 7215.72 306.5 1049.137
+ }
+ Loy_Manara_Refinery_3 {
+  coords 7028.975 308.379 1075.316
+ }
+ Military_Base_1 {
+  coords 5685.611 122.799 11700.907
+ }
+ Military_Base_2 {
+  coords 5903.021 109.515 11563.374
+ }
+ Military_Base_3 {
+  coords 5885.934 109.595 11406.468
+ }
+ Mulladost_1 {
+  coords 1955.963 313.618 7711.962
+ }
+ Mulladost_2 {
+  coords 2197.617 312.355 7662.228
+ }
+ Mulladost_3 {
+  coords 2120.689 311.424 7633.653
+ }
+ Nagara_1 {
+  coords 3139.805 86.815 9984.812
+ }
+ Nagara_2 {
+  coords 3012.295 87.164 9938.294
+ }
+ Nagara_3 {
+  coords 2881.984 88.163 9902.546
+ }
+ Nur_1 {
+  coords 1855.784 178.955 11952.308
+ }
+ Nur_2 {
+  coords 1865.94 175.554 12060.035
+ }
+ Nur_3 {
+  coords 1822.665 172.39 12022.406
+ }
+ Rasman_1 {
+  coords 6258.225 91.188 11210.779
+ }
+ Rasman_2 {
+  coords 6276.784 93.953 11331.954
+ }
+ Rasman_3 {
+  coords 6359.753 90.34 11368.057
+ }
+ Rasman_Outpost_1 {
+  coords 6075.704 100.016 10521.703
+ }
+ Rasman_Outpost_2 {
+  coords 6183.307 100.016 10515.069
+ }
+ Rasman_Outpost_3 {
+  coords 6021.202 93.813 10548.185
+ }
+ Ravanay_1 {
+  coords 11613.874 297.398 8395.945
+ }
+ Ravanay_2 {
+  coords 11534.679 302.801 8302.032
+ }
+ Ravanay_3 {
+  coords 11557.522 327.021 8166.259
+ }
+ Sagram_Refinery_1 {
+  coords 9398.288 190.504 10125.728
+ }
+ Sagram_Refinery_2 {
+  coords 9472.146 192.002 10080.381
+ }
+ Sagram_Refinery_3 {
+  coords 9494.505 196.918 10071.45
+ }
+ Sakhe_1 {
+  coords 3538.689 261.502 4225.57
+ }
+ Sakhe_2 {
+  coords 3711.127 258.817 4369.528
+ }
+ Sakhe_3 {
+  coords 3806.061 260.613 4616.132
+ }
+ Shamali_1 {
+  coords 4183.087 54.875 11860.087
+ }
+ Shamali_2 {
+  coords 4201.186 52.772 11802.221
+ }
+ Shamali_3 {
+  coords 4233.242 68.996 11885.356
+ }
+ Shukurkalay_1 {
+  coords 1505.174 241.497 3541.171
+ }
+ Shukurkalay_2 {
+  coords 1491.541 245.771 3573.321
+ }
+ Shukurkalay_3 {
+  coords 1497.406 259.431 3707.537
+ }
+ Sultansafe_1 {
+  coords 6615.662 375.582 2088.448
+ }
+ Sultansafe_2 {
+  coords 6518.874 380.69 2133.449
+ }
+ Sultansafe_3 {
+  coords 6722.571 348.725 2021.2
+ }
+ Timurkalay_1 {
+  coords 9005.963 294.687 5378.975
+ }
+ Timurkalay_2 {
+  coords 8945.622 306.207 5442.09
+ }
+ Timurkalay_3 {
+  coords 8794.959 300.551 5181.537
+ }
+ Zavarak_1 {
+  coords 9952.806 154.846 11629.678
+ }
+ Zavarak_2 {
+  coords 10004.545 171.54 11381.843
+ }
+ Zavarak_3 {
+  coords 9795.753 158.986 11583.76
+ }
+}
